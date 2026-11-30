@@ -4,6 +4,7 @@ import WhySection from "@/components/WhySection";
 import TrainingGoalsSection from "@/components/TrainingGoalsSection";
 import ProgramsSection from "@/components/ProgramsSection";
 import CoachesSection from "@/components/CoachesSection";
+import ReviewsSection from "@/components/ReviewsSection";
 import InstagramSection from "@/components/InstagramSection";
 
 import { client } from "@/sanity/client";
@@ -38,13 +39,14 @@ export default async function Home() {
 
   return (
     <div>
-      <main className="flex flex-col gap-8">
+      <main className="flex flex-col gap-8 max-sm:overflow-hidden">
         <Hero heroData={heroData} />
         <AboutSection />
         <TrainingGoalsSection />
         <WhySection />
         <ProgramsSection programs={programs} />
         <CoachesSection />
+        <ReviewsSection />
         <InstagramSection />
         {/*
         <Schedule />

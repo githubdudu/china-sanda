@@ -2,7 +2,8 @@ import Image from "next/image";
 
 import { ScrollReveal } from "./ScrollReveal";
 
-const ABOUT_IMAGE = "https://images.unsplash.com/photo-1620123083473-16ec15498174?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxib3hlciUyMHdyYXBwaW5nJTIwaGFuZHN8ZW58MXx8fHwxNzU5ODY4NTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080";
+const ABOUT_IMAGE =
+  "https://images.unsplash.com/photo-1620123083473-16ec15498174?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxib3hlciUyMHdyYXBwaW5nJTIwaGFuZHN8ZW58MXx8fHwxNzU5ODY4NTQ3fDA&ixlib=rb-4.1.0&q=80&w=1080";
 
 function AboutSection() {
   return (
@@ -34,18 +35,25 @@ function AboutSection() {
           <ScrollReveal delay={0.4}>
             <div className="space-y-6">
               <p className="text-lg leading-relaxed text-foreground/80">
-                We specialize in practical, high-quality combat sports, offering programs in Kickboxing, Chinese Sanda, Brazilian Jiu-Jitsu(BJJ), and Youth Martial Arts.
+                We specialize in practical, high-quality combat sports, offering
+                programs in Kickboxing, Chinese Sanda, Brazilian Jiu-Jitsu(BJJ),
+                and Youth Martial Arts.
               </p>
 
               <div className="border-l-4 border-secondary pl-6 py-4 bg-background-secondary">
                 <p className="display text-2xl italic">
-                  &quot;Be water, my friend. Water can flow or it can crash.&quot;
+                  &quot;Be water, my friend. Water can flow or it can
+                  crash.&quot;
                 </p>
-                  <p className="display text-primary "> -- Bruce Lee</p>
+                <p className="display text-primary "> -- Bruce Lee</p>
               </div>
 
               <p className="text-lg leading-relaxed text-foreground/80">
-                Whether you are stepping onto the mat for the first time, looking to build strength, or seeking confidence and discipline for your kids, you belong here. Our community welcomes working professionals, students, families, and fitness lovers. You will train in a safe, supportive, and friendly environment.
+                Whether you are stepping onto the mat for the first time,
+                looking to build strength, or seeking confidence and discipline
+                for your kids, you belong here. Our community welcomes working
+                professionals, students, families, and fitness lovers. You will
+                train in a safe, supportive, and friendly environment.
               </p>
 
               <a
