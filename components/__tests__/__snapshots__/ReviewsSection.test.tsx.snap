@@ -328,7 +328,7 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
               class="mb-8 flex-1 text-base leading-relaxed text-foreground/85"
             >
               “
-              A welcoming place to start training. The coaches explain each movement clearly and make every class challenging in the best way.
+              This is the only place in New Zealand where you can be trained directly by Chinese national athletes, and where they even train athletes for the Chinese national team. The coaches are always smiling and focus on building a connection with the kids while maintaining discipline. 
               ”
             </blockquote>
             <div
@@ -338,12 +338,12 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
                 <p
                   class="font-semibold"
                 >
-                  Alex M.
+                  Mrs Wyre
                 </p>
                 <p
                   class="mt-1 text-sm text-foreground/65"
                 >
-                  Beginner student
+                  Local Guide
                 </p>
               </div>
             </div>
@@ -445,7 +445,7 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
               class="mb-8 flex-1 text-base leading-relaxed text-foreground/85"
             >
               “
-              Great energy, supportive people, and thoughtful coaching. I leave every session feeling stronger and more focused.
+              It's an amazing club for kids to learn Sanda! The coaches are very professional, passionate, and dedicated. A fantastic place for kids to learn, grow, and build confidence. Highly recommended! ❤️
               ”
             </blockquote>
             <div
@@ -455,12 +455,12 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
                 <p
                   class="font-semibold"
                 >
-                  Jamie L.
+                  Wu Daisy
                 </p>
                 <p
                   class="mt-1 text-sm text-foreground/65"
                 >
-                  Kickboxing student
+                  Local Guide
                 </p>
               </div>
             </div>
@@ -562,7 +562,7 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
               class="mb-8 flex-1 text-base leading-relaxed text-foreground/85"
             >
               “
-              The coaches are patient and encouraging. Training has helped our child grow in confidence, discipline, and fitness.
+              The classes are also varied, engaging and fun. Even though it’s a full hour of high-intensity training, my daughter stays focused and involved the whole time and absolutely loves it. Highly recommended!
               ”
             </blockquote>
             <div
@@ -572,12 +572,246 @@ exports[`ReviewsSection > renders with default props and matches snapshot 1`] = 
                 <p
                   class="font-semibold"
                 >
-                  Morgan T.
+                  yujun linghu
                 </p>
                 <p
                   class="mt-1 text-sm text-foreground/65"
                 >
                   Youth program parent
+                </p>
+              </div>
+            </div>
+          </article>
+          <article
+            class="flex w-[min(82vw,22rem)] shrink-0 snap-start flex-col border-t-4 border-primary bg-background p-6 sm:p-7"
+          >
+            <div
+              aria-label="5 out of 5 stars"
+              class="flex items-center gap-1 text-secondary mb-5"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+            </div>
+            <blockquote
+              class="mb-8 flex-1 text-base leading-relaxed text-foreground/85"
+            >
+              “
+              My child been learning sanda here about a year. Heaps of improvement. Very professional and patient coaches. Great facility. Class is well organized. Child likes it very much. Very recommended.
+              ”
+            </blockquote>
+            <div
+              class="flex items-end justify-between gap-4 border-t border-foreground/10 pt-4"
+            >
+              <div>
+                <p
+                  class="font-semibold"
+                >
+                  Lu
+                </p>
+                <p
+                  class="mt-1 text-sm text-foreground/65"
+                >
+                  parent
+                </p>
+              </div>
+            </div>
+          </article>
+          <article
+            class="flex w-[min(82vw,22rem)] shrink-0 snap-start flex-col border-t-4 border-primary bg-background p-6 sm:p-7"
+          >
+            <div
+              aria-label="5 out of 5 stars"
+              class="flex items-center gap-1 text-secondary mb-5"
+            >
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+              <svg
+                aria-hidden="true"
+                class="lucide lucide-star"
+                fill="currentColor"
+                height="18"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="18"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+                />
+              </svg>
+            </div>
+            <blockquote
+              class="mb-8 flex-1 text-base leading-relaxed text-foreground/85"
+            >
+              “
+              After a month of training, my child's physical coordination has improved significantly, and their self-confidence has increased. The coach is very dedicated and responsible! Highly recommended!
+              ”
+            </blockquote>
+            <div
+              class="flex items-end justify-between gap-4 border-t border-foreground/10 pt-4"
+            >
+              <div>
+                <p
+                  class="font-semibold"
+                >
+                  William W
+                </p>
+                <p
+                  class="mt-1 text-sm text-foreground/65"
+                >
+                  parent
                 </p>
               </div>
             </div>
