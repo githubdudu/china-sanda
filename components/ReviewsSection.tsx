@@ -8,25 +8,34 @@ import { ScrollReveal } from "./ScrollReveal";
 
 const reviews = [
   {
-    name: "Alex M.",
-    detail: "Beginner student",
-    date: "Sample review",
+    name: "Mrs Wyre",
+    detail: "Local Guide",
     quote:
-      "A welcoming place to start training. The coaches explain each movement clearly and make every class challenging in the best way.",
+      "This is the only place in New Zealand where you can be trained directly by Chinese national athletes, and where they even train athletes for the Chinese national team. The coaches are always smiling and focus on building a connection with the kids while maintaining discipline. ",
   },
   {
-    name: "Jamie L.",
-    detail: "Kickboxing student",
-    date: "Sample review",
+    name: "Wu Daisy",
+    detail: "Local Guide",
     quote:
-      "Great energy, supportive people, and thoughtful coaching. I leave every session feeling stronger and more focused.",
+      "It's an amazing club for kids to learn Sanda! The coaches are very professional, passionate, and dedicated. A fantastic place for kids to learn, grow, and build confidence. Highly recommended! ❤️",
   },
   {
-    name: "Morgan T.",
+    name: "yujun linghu",
     detail: "Youth program parent",
-    date: "Sample review",
     quote:
-      "The coaches are patient and encouraging. Training has helped our child grow in confidence, discipline, and fitness.",
+      "The classes are also varied, engaging and fun. Even though it’s a full hour of high-intensity training, my daughter stays focused and involved the whole time and absolutely loves it. Highly recommended!",
+  },
+  {
+    name: "Lu",
+    detail: "parent",
+    quote:
+      "My child been learning sanda here about a year. Heaps of improvement. Very professional and patient coaches. Great facility. Class is well organized. Child likes it very much. Very recommended.",
+  },
+  {
+    name: "William W",
+    detail: "parent",
+    quote:
+      "After a month of training, my child's physical coordination has improved significantly, and their self-confidence has increased. The coach is very dedicated and responsible! Highly recommended!",
   },
 ];
 
