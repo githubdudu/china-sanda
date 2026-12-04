@@ -70,8 +70,8 @@ function TrainingGoalsSection() {
         <ScrollRevealGroup className="grid gap-x-12 md:grid-cols-2">
           {trainingGoals.map((goal) => (
             <ScrollRevealItem key={goal.number}>
-              <article className="border-t border-foreground/20 md:px-8 py-8 md:py-16 hover:[&_h3]:border-primary">
-                <div className="mb-8 flex items-center gap-4 ">
+              <article className="border-t border-foreground/20 md:px-8 py-4 md:py-16 hover:[&_h3]:border-primary">
+                <div className="mb-2 md:mb-8 flex items-center gap-4 ">
                   <goal.icon
                     aria-hidden="true"
                     className="text-primary"
@@ -81,7 +81,7 @@ function TrainingGoalsSection() {
                   <h3 className="text-3xl md:text-5xl border-transparent border-b-4 transition-all duration-100">{goal.title}</h3>
                 </div>
 
-                <p className="mb-8 leading-relaxed text-foreground/75">
+                <p className="mb-2 md:mb-8 leading-relaxed text-foreground/75">
                   {goal.takeaway}
                 </p>
 
