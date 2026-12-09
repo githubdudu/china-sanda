@@ -5,6 +5,7 @@ import TrainingGoalsSection from "@/components/TrainingGoalsSection";
 import ProgramsSection from "@/components/ProgramsSection";
 import CoachesSection from "@/components/CoachesSection";
 import ReviewsSection from "@/components/ReviewsSection";
+import QandASection from "@/components/FAQ";
 import InstagramSection from "@/components/InstagramSection";
 
 import { client } from "@/sanity/client";
@@ -47,6 +48,7 @@ export default async function Home() {
         <ProgramsSection programs={programs} />
         <CoachesSection />
         <ReviewsSection />
+        <QandASection />
         <InstagramSection />
         {/*
         <Schedule />
